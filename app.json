@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "portfolioApp",
+    "slug": "portfolioApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-profile-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.llacuna750.portfolioApp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "979843da-1727-4ca7-8ea8-d8e6ca0c2954"
+      }
+    }
+  }
+}
